@@ -1,0 +1,4 @@
+{
+  "name": "Java DevContainer",
+  "image": "mcr.microsoft.com/devcontainers/java"
+}
